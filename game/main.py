@@ -15,6 +15,7 @@ MUTED = (160, 175, 210)
 GOLD = (255, 212, 71)
 GOLD_GLOW = (255, 240, 160)
 CYAN = (72, 219, 251)
+ORANGE = (255, 140, 30)
 CORAL = (255, 95, 109)
 HEART_RED = (255, 75, 100)
 
@@ -41,7 +42,7 @@ def draw_ship(surface: pygame.Surface, rect: pygame.Rect) -> None:
         (rect.left, bottom_y),
         (rect.left + 6, top_y + 6),
     ]
-    pygame.draw.polygon(surface, CYAN, hull)
+    pygame.draw.polygon(surface, ORANGE, hull)
     pygame.draw.polygon(surface, WHITE, hull, 2)
     # Cockpit
     pygame.draw.ellipse(surface, (18, 42, 74), (cx - 12, top_y + 2, 24, 10))
