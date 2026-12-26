@@ -1,6 +1,7 @@
 import asyncio
 import math
 import random
+
 import pygame
 
 WIDTH, HEIGHT = 800, 600
@@ -18,7 +19,9 @@ CORAL = (255, 95, 109)
 HEART_RED = (255, 75, 100)
 
 
-def draw_star(surface: pygame.Surface, cx: float, cy: float, outer_r: float, inner_r: float, color: tuple, angle: float = 0.0) -> None:
+def draw_star(
+    surface: pygame.Surface, cx: float, cy: float, outer_r: float, inner_r: float, color: tuple, angle: float = 0.0
+) -> None:
     points = []
     for i in range(10):
         r = outer_r if i % 2 == 0 else inner_r
